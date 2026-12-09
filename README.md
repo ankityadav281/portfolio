@@ -50,11 +50,11 @@ Computer Science and Engineering undergraduate at **Lovely Professional Universi
 ## 📜 Certifications
 
 - **[Basics of DSA (Certificate of Merit · Grade A)](https://drive.google.com/file/d/10pf5r6OpANMsoLK_sQu50UP0l9Pj-f9O/view?usp=drive_link)** — LPU · Centre for Professional Enhancement (Jun – Jul '25)
-- **[Java Programming](https://drive.google.com/file/d/1IykTsjttknMqCqao95MxSZZXsyAf_R6K/view?usp=drive_link)** — iamneo · 72 Hours (May '25)
+- **[Java Programming](https://drive.google.com/file/d/1MYskwo1MaUDPj3mvYpFykFp0usZ3ZhXt/view?usp=drive_link)** — iamneo · 72 Hours (May '25)
 - **[Cloud Computing](https://drive.google.com/file/d/124muKRV7zJVth1ez3RSBEcL3hxPhJlBd/view?usp=drive_link)** — NPTEL · IIT Kharagpur · 12 Weeks (Apr '25)
-- **[Data Structures and Algorithm](https://drive.google.com/file/d/1wYUmEFLkWwBCazN-rTn6B8Y70QqPBSWh/view?usp=drive_link)** — iamneo · 72 Hours (Dec '24)
-- **[Object Oriented Programming](https://drive.google.com/file/d/1MYskwo1MaUDPj3mvYpFykFp0usZ3ZhXt/view?usp=drive_link)** — iamneo · 72 Hours (Dec '24)
-- **[Python for Data Science](https://drive.google.com/file/d/1GkF4ofMseOR1h6FksiXGvrj_0doghrgx/view?usp=drive_link)** — Board Infinity (Feb '24)
+- **[Data Structures and Algorithm](https://drive.google.com/file/d/1GkF4ofMseOR1h6FksiXGvrj_0doghrgx/view?usp=drive_link)** — iamneo · 72 Hours (Dec '24)
+- **[Object Oriented Programming](https://drive.google.com/file/d/1IykTsjttknMqCqao95MxSZZXsyAf_R6K/view?usp=drive_link)** — iamneo · 72 Hours (Dec '24)
+- **[Python for Data Science](https://drive.google.com/file/d/1wYUmEFLkWwBCazN-rTn6B8Y70QqPBSWh/view?usp=drive_link)** — Board Infinity (Feb '24)
 
 ---
 
