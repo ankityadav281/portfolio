@@ -807,24 +807,25 @@
       </div>
 
       <!-- Minimal Form -->
-      <div class="contact-form-minimal">
+      <form id="contact-form" class="contact-form-minimal" onsubmit="handleEditorialSubmit(event)" novalidate>
         <div class="form-line-group">
           <label class="form-line-label" for="inp-name">Your Name</label>
-          <input type="text" id="inp-name" class="form-line-input" placeholder="e.g. Alex Mercer" autocomplete="off">
+          <input type="text" id="inp-name" name="name" class="form-line-input" placeholder="e.g. Alex Mercer" autocomplete="name" required>
         </div>
         <div class="form-line-group">
           <label class="form-line-label" for="inp-email">Your Email</label>
-          <input type="email" id="inp-email" class="form-line-input" placeholder="alex@company.com" autocomplete="off">
+          <input type="email" id="inp-email" name="email" class="form-line-input" placeholder="alex@company.com" autocomplete="email" required>
         </div>
         <div class="form-line-group">
           <label class="form-line-label" for="inp-msg">Your Message</label>
-          <textarea id="inp-msg" class="form-line-textarea" placeholder="Tell me about the role, project, or vision..."></textarea>
+          <textarea id="inp-msg" name="message" class="form-line-textarea" placeholder="Tell me about the role, project, or vision..." required></textarea>
         </div>
-        <button class="btn-submit-editorial" onclick="handleEditorialSubmit()">
+        <button type="submit" class="btn-submit-editorial">
           <span>Send Inquiry</span>
           <span>↗</span>
         </button>
-      </div>
+        <div id="contact-status" class="contact-status" aria-live="polite"></div>
+      </form>
 
     </div>
 
