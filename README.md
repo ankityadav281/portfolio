@@ -23,6 +23,8 @@ Computer Science and Engineering undergraduate at **Lovely Professional Universi
 | **[Aasha](https://github.com/yosobanta/Aasha)** | Kotlin, Jetpack Compose, Room SQLite, Firebase, WorkManager, Hilt | Mission-critical offline-first Android app for rural community health workers (ASHA) with Clean Architecture, fuzzy duplicate detection, encrypted MPIN security, and trilingual UI (Hindi, Bengali, Marathi). |
 | **[Student Management System](https://github.com/ankityadav281/Student-Management-System)** | Python, Django, Node.js, Relational DB, JWT | Academic SIS and ERP with tri-role RBAC (Admin, Teacher, Student), real-time attendance analytics, automated GPA & report cards, and fee invoice management. |
 | **[Parking Slot Allocation](https://github.com/ankityadav281/parking-slot-allocation)** | C++, STL, Heaps, Priority Queues, Hash Maps | High-efficiency parking facility management system leveraging $O(\log n)$ min-heap slot allocation, collision avoidance, and dynamic vehicle routing. |
+| **[LaundrySlot](https://github.com/ankityadav281/LaundrySlot)** | Kotlin 2.1, Jetpack Compose, Room v6, Firebase, Hilt, WorkManager | Offline-first smart hostel laundry Android app with atomic Firestore slot locking (`machine_slot_locks`), live machine dashboards, AES-256 MPIN security, and 4-language support. |
+| **Cyber Sentinel** | React 18, Node.js 20, Express 4, Socket.IO, PostgreSQL, Gemini AI | AI-assisted Security Operations Center (SOC) platform streaming live host telemetry with MITRE ATT&CK rules, 8-state NIST SP 800-61 SHA-256 hash-chained incidents, and human-approved AI Copilot. |
 
 ---
 

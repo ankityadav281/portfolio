@@ -156,7 +156,7 @@
           <a href="#work" class="stat-action-arrow">↗</a>
         </div>
         <div class="mono-label" style="color:var(--text-subtle);font-size:0.65rem;margin-top:1.5rem;">
-          6 PRODUCTION PROJECTS
+          8 PRODUCTION PROJECTS
         </div>
       </div>
 
@@ -423,6 +423,68 @@
         </div>
       </div>
 
+      <!-- Project 7: LaundrySlot -->
+      <div class="project-editorial-card">
+        <div>
+          <div class="project-meta-top">
+            <span class="mono-label" style="color:var(--text-subtle);">07</span>
+            <span class="project-category-tag">ANDROID · OFFLINE-FIRST · CLEAN ARCHITECTURE</span>
+          </div>
+          <h3 class="project-editorial-title">LaundrySlot – Smart Hostel Laundry Booking</h3>
+          <p class="project-editorial-desc">
+            Offline-first Android application eliminating hostel laundry queues and slot clashes. Combines live machine availability, 2-tap instant wash starts, and conflict-free hourly slot reservations using atomic Firestore transactions, Room SQLite sync, and AES-256 encrypted MPIN security.
+          </p>
+          <div class="project-tech-row">
+            <span class="tech-tag-mono">Kotlin 2.1</span>
+            <span class="tech-tag-mono">Jetpack Compose</span>
+            <span class="tech-tag-mono">Room v6</span>
+            <span class="tech-tag-mono">Firebase</span>
+            <span class="tech-tag-mono">Hilt</span>
+            <span class="tech-tag-mono">WorkManager</span>
+          </div>
+          <div class="project-links-row">
+            <a href="https://github.com/ankityadav281/LaundrySlot" target="_blank" class="link-editorial-action">
+              <span>View Repository</span>
+              <span>↗</span>
+            </a>
+            <button class="btn-specs-open" onclick="openModal('modal-laundryslot')">Full Specifications</button>
+          </div>
+        </div>
+        <div class="project-visual-preview">
+          <div class="preview-gradient-glow" style="background: radial-gradient(circle, rgba(13, 148, 136, 0.42) 0%, transparent 75%);"></div>
+          <div class="preview-title-watermark">LaundrySlot</div>
+        </div>
+      </div>
+
+      <!-- Project 8: Cyber Sentinel -->
+      <div class="project-editorial-card">
+        <div>
+          <div class="project-meta-top">
+            <span class="mono-label" style="color:var(--text-subtle);">08</span>
+            <span class="project-category-tag">CYBERSECURITY · SOC PLATFORM · FULL-STACK</span>
+          </div>
+          <h3 class="project-editorial-title">Cyber Sentinel – AI-Assisted Threat Monitoring &amp; SOC</h3>
+          <p class="project-editorial-desc">
+            Unified Security Operations Center (SOC) platform streaming live host telemetry via Node.js endpoint agents and Socket.IO. Features MITRE ATT&amp;CK detection rules, an 8-state NIST SP 800-61 incident lifecycle with SHA-256 hash-chained evidence, static malware inspection, and a human-governed AI Copilot.
+          </p>
+          <div class="project-tech-row">
+            <span class="tech-tag-mono">React 18</span>
+            <span class="tech-tag-mono">Node.js 20</span>
+            <span class="tech-tag-mono">Express 4</span>
+            <span class="tech-tag-mono">Socket.IO</span>
+            <span class="tech-tag-mono">PostgreSQL</span>
+            <span class="tech-tag-mono">MITRE ATT&amp;CK</span>
+          </div>
+          <div class="project-links-row">
+            <button class="btn-specs-open" onclick="openModal('modal-cybersentinel')">Full Specifications</button>
+          </div>
+        </div>
+        <div class="project-visual-preview">
+          <div class="preview-gradient-glow" style="background: radial-gradient(circle, rgba(79, 70, 229, 0.4) 0%, transparent 75%);"></div>
+          <div class="preview-title-watermark">Cyber Sentinel</div>
+        </div>
+      </div>
+
     </div>
 
   </div>
@@ -460,6 +522,7 @@
           <li>Node.js & Express.js 5</li>
           <li>Django 6.1 & REST (DRF)</li>
           <li>Jetpack Compose</li>
+          <li>Hilt & WorkManager</li>
           <li>Tailwind CSS</li>
           <li>Room Database</li>
         </ul>
@@ -469,11 +532,12 @@
       <div class="skill-col">
         <div class="skill-col-label">03 / Data & Platforms</div>
         <ul class="skill-items-list">
+          <li>PostgreSQL & Socket.IO</li>
           <li>MySQL (mysql2 pool)</li>
           <li>MongoDB & Mongoose</li>
           <li>SQLite (Atomic Trans.)</li>
           <li>Firebase Firestore & Auth</li>
-          <li>Git & GitHub</li>
+          <li>Docker, Git & GitHub</li>
           <li>Postman / REST APIs</li>
         </ul>
       </div>
@@ -488,6 +552,7 @@
           <li>Database Management (DBMS)</li>
           <li>Computer Networks</li>
           <li>System Design Principles</li>
+          <li>SOC & Security Architecture</li>
         </ul>
       </div>
 
@@ -783,6 +848,55 @@
     <div class="modal-footer">
       <a href="https://github.com/ankityadav281/parking-slot-allocation" target="_blank" class="btn-pill-dark">View Repository ↗</a>
       <button class="btn-specs-open" onclick="closeModal('modal-parking')">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 7: LaundrySlot -->
+<div class="modal-overlay" id="modal-laundryslot">
+  <div class="modal-box">
+    <button class="modal-close-btn" onclick="closeModal('modal-laundryslot')">✕</button>
+    <div class="modal-tag">07 / MOBILE SYSTEMS &amp; CONCURRENCY</div>
+    <h2 class="modal-title">LaundrySlot – Smart Hostel Laundry Booking</h2>
+    <div class="modal-stack">Kotlin 2.1.0 · Jetpack Compose (Material 3) · Room 2.7 (Schema v6) · Firebase Firestore &amp; Auth · Hilt 2.55 · WorkManager · DataStore</div>
+    <p class="modal-desc">
+      Smart hostel laundry management Android application (targeting Android 7.0 through Android 16) built with MVVM Clean Architecture to solve long laundry room queues, wasted trips, and resident slot clashes across 9 machines in 2 hostel blocks.
+    </p>
+    <h4 class="modal-features-title">Technical Specifications &amp; Decisions</h4>
+    <ul class="modal-features-list">
+      <li>Atomic Concurrency &amp; Slot Locking: Two-tap Start Now and 17 daily hourly slots (06:00 AM – 11:00 PM) backed by Firestore machine_slot_locks transactions so two phones cannot claim the same machine or overlapping slot, issuing booking passes (e.g., #LS-8941).</li>
+      <li>Offline-First Room &amp; SyncWorker Architecture: Room v6 SQLite serves as the single local source of truth with indexed bookings and sync states, automatically synchronized with Cloud Firestore via WorkManager.</li>
+      <li>Live Dashboard &amp; Cycle Presets: Real-time Available / In Use / Out of Order counters, debounced search with Block/Floor/Type filters, admin-cleared fault locking, and 4 cycle presets (Quick Wash 30m, Standard 45m, Heavy/Bedding 60m, Turbo Dry 40m).</li>
+      <li>Hardened Local Security: 4-digit MPIN and password hashes stored in AES-256 EncryptedSharedPreferences, paired with per-user Firestore security rules, R8 release shrinking, and PII-free logging.</li>
+      <li>Multilingual Accessibility &amp; Testing: Supports 4 languages (EN, HI, BN, MR) with light/dark themes, RTL support, boot-persistent WorkManager cycle reminders (15m pre-slot &amp; wash completion), and 24 local unit tests.</li>
+    </ul>
+    <div class="modal-footer">
+      <a href="https://github.com/ankityadav281/LaundrySlot" target="_blank" class="btn-pill-dark">View Repository ↗</a>
+      <button class="btn-specs-open" onclick="closeModal('modal-laundryslot')">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 8: Cyber Sentinel -->
+<div class="modal-overlay" id="modal-cybersentinel">
+  <div class="modal-box">
+    <button class="modal-close-btn" onclick="closeModal('modal-cybersentinel')">✕</button>
+    <div class="modal-tag">08 / SECURITY OPERATIONS &amp; THREAT MONITORING</div>
+    <h2 class="modal-title">Cyber Sentinel – AI-Assisted Threat Monitoring &amp; SOC Platform</h2>
+    <div class="modal-stack">React 18 · Vite · Node.js 20 · Express 4 · Socket.IO · PostgreSQL (18 Tables) · Gemini AI + Offline Fallback · Docker</div>
+    <p class="modal-desc">
+      Capstone SOC prototype and research testing framework unifying live endpoint telemetry, MITRE ATT&amp;CK threat detection, external threat-intel feeds, and NIST SP 800-61 incident response into one auditable console.
+    </p>
+    <h4 class="modal-features-title">Technical Specifications &amp; Decisions</h4>
+    <ul class="modal-features-list">
+      <li>Real-Time Telemetry &amp; Detection Engine: Lightweight Node.js agent streams CPU, RAM, disk, and socket telemetry over Socket.IO; 10 ATT&amp;CK-mapped rules handle single-event, threshold, sequence, and multi-source correlation (~59 ms to evaluate 10,000 events in memory).</li>
+      <li>Tamper-Evident NIST Incident Lifecycle: Server-enforced 8-state NIST SP 800-61 workflow (NEW → TRIAGED → INVESTIGATING → CONTAINMENT → ERADICATION → RECOVERY → RESOLVED → CLOSED) backed by a SHA-256 hash-chained evidence timeline.</li>
+      <li>Defense-in-Depth Security Controls: HS256 JWT with refresh token rotation &amp; reuse family revocation, bcrypt (cost 12) with 5-attempt lockout, RFC 6238 TOTP MFA, HMAC-SHA256 telemetry validation (±5 min nonce window), Helmet/CORS/rate limits, and 0o600 static quarantine upload hardening.</li>
+      <li>Human-Governed AI Copilot: ReAct analyst assistant (22 platform tools, up to 4 reasoning steps, offline rule-based fallback) featuring prompt-injection screening, secret scrubbing, and mandatory human approval before response execution.</li>
+      <li>Verification &amp; Research Benchmarking: 132/132 assertions passing across 21 backend test suites (1.08 s) and 9/9 pipeline checks; accompanied by a Python evaluation framework targeting CIC-IDS2017, UNSW-NB15, TON_IoT, and ThreatFox/CISA KEV/Feodo enrichment.</li>
+    </ul>
+    <div class="modal-footer">
+      <button class="btn-specs-open" onclick="closeModal('modal-cybersentinel')">Close</button>
     </div>
   </div>
 </div>
