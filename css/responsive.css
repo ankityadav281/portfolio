@@ -19,6 +19,12 @@
   .grid-lines-bg {
     padding: 0 1.8rem;
   }
+  nav {
+    gap: 1.5rem;
+  }
+  .nav-links {
+    gap: 1.4rem;
+  }
 
   /* Hero Section */
   .hero-side-block {
@@ -99,6 +105,12 @@
     gap: 2.5rem !important;
   }
 
+  /* Certifications 2-Column Grid */
+  .certs-editorial-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 1.5rem !important;
+  }
+
   /* Academics Single / Double Column */
   .academics-grid {
     grid-template-columns: 1fr !important;
@@ -170,7 +182,7 @@
   }
 
   /* Section Padding */
-  #about, #work, #skills, #experience, #contact {
+  #about, #work, #skills, #certifications, #experience, #contact {
     padding: 5rem 0;
   }
 
@@ -295,6 +307,16 @@
   }
   .skill-col {
     padding-top: 1.2rem;
+  }
+
+  /* Certifications 1-Column Stack */
+  .certs-editorial-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.4rem !important;
+  }
+  .cert-editorial-card {
+    padding: 1.8rem 1.4rem;
+    border-radius: 12px;
   }
 
   /* Experience & Academics */
@@ -477,7 +499,13 @@
   }
 
   /* Section Padding */
-  #about, #work, #skills, #experience, #contact {
+  #about, #work, #skills, #certifications, #experience, #contact {
     padding: 4rem 0;
+  }
+  .cert-editorial-card {
+    padding: 1.5rem 1.15rem;
+  }
+  .cert-editorial-title {
+    font-size: 1.45rem;
   }
 }
